@@ -15,6 +15,17 @@ Vrinda Store needs to understand its sales performance and customer purchasing p
 
 The project focuses on transforming raw sales data into meaningful information that can help understand customer segments, sales channels, monthly performance, and order distribution.
 
+##  Key Business Insights
+
+Based on the analysis of the 2022 retail sales dataset, the following insights were identified:
+
+- **Monthly Performance:** March recorded the highest sales of ₹19,28,066, while November recorded the lowest sales of ₹16,15,356.
+- **Gender Analysis:** Female customers contributed ₹1,35,62,773 in sales, compared to ₹76,13,604 from male customers.
+- **Order Status:** A total of 28,641 orders were successfully delivered, making Delivered the largest order status category.
+- **State-Wise Performance:** Maharashtra recorded the highest sales of ₹29,82,659 among the states included in the analysis.
+- **Sales Channels:** Amazon contributed the highest share of orders at approximately 35.48%.
+- **Customer Segmentation:** Adult customers represented the largest customer age group in the analysis.
+
 ##  Project Objectives
 
 - Analyze overall sales performance.
