@@ -103,20 +103,6 @@ By using data processing, Pivot Tables, Pivot Charts, and an interactive dashboa
 
 This project reflects my practical understanding of Excel-based data analysis, visualization, and business reporting as an aspiring Data Analyst.
 
-##  Project Information
-
-| Details | Information |
-|---|---|
-| Project Name | Vrinda Store Sales Analysis |
-| Domain | Data Analytics |
-| Dataset Period | 2022 |
-| Tool Used | Microsoft Excel |
-| Project Type | Excel Data Analytics |
-| Created By | Musik Alam |
-| GitHub Profile | [Musik Alam](https://github.com/musikalam0786) |
-
----
-
 ## 📸 Dashboard Preview
 
 ![Vrinda Store Sales Analysis Dashboard](Vrindra_Store_Dashboard.png)
