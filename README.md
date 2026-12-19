@@ -1,6 +1,6 @@
 #Vrinda-Store-Data-Analysis (Interactive Dashboard creation using MS Excel)
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Vrinda Store Sales Analysis Report** is an Excel-based Data Analytics project focused on analyzing retail sales performance for the year 2022.
 
@@ -8,13 +8,13 @@ This project uses Microsoft Excel to organize, analyze, and visualize sales data
 
 The main objective is to understand customer purchasing behaviour, sales trends, order performance, and sales distribution to support better business decisions.
 
-## 🎯 Business Problem
+##  Business Problem
 
 Vrinda Store needs to understand its sales performance and customer purchasing patterns to identify business opportunities and improve decision-making.
 
 The project focuses on transforming raw sales data into meaningful information that can help understand customer segments, sales channels, monthly performance, and order distribution.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyze overall sales performance.
 - Understand customer purchasing behaviour.
@@ -25,7 +25,7 @@ The project focuses on transforming raw sales data into meaningful information t
 - Understand order status distribution.
 - Develop an interactive Excel dashboard.
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 | Tool | Purpose |
 |---|---|
@@ -35,7 +35,7 @@ The project focuses on transforming raw sales data into meaningful information t
 | Excel Slicers | Interactive filtering |
 | Excel Dashboard | Business reporting |
 
-## 🧹 Data Cleaning and Data Processing
+##  Data Cleaning and Data Processing
 
 The project involves working with retail sales data containing customer, order, product, sales, and geographical information.
 
@@ -49,7 +49,7 @@ The data processing workflow includes:
 
 *Note: Additional cleaning operations should be documented according to the actual operations performed on the dataset.*
 
-## 📈 Data Analysis Performed
+##  Data Analysis Performed
 
 The following areas were covered in the sales analysis:
 
@@ -75,7 +75,7 @@ The following areas were covered in the sales analysis:
 **6. Sales Channel Analysis**
 - Compared order distribution across different e-commerce platforms.
 
-## 💡 Key Business Insights
+##  Key Business Insights
 
 Based on the analysis of the 2022 retail sales dataset, the following insights were identified:
 
@@ -101,7 +101,7 @@ The project includes an interactive Excel dashboard with the following features:
 - Pivot Charts for visual reporting.
 - Interactive Slicers for filtering data.
 
-## 🚀 Business Recommendations
+##  Business Recommendations
 
 Based on the analysis, businesses can consider the following recommendations:
 
@@ -127,7 +127,7 @@ Vrinda-Analysis-Dashboard/
     └── Project Documentation
 ```
 
-## 🧠 Skills Demonstrated
+##  Skills Demonstrated
 
 - Microsoft Excel
 - Data Analysis
@@ -162,7 +162,7 @@ By using data processing, Pivot Tables, Pivot Charts, and an interactive dashboa
 
 This project reflects my practical understanding of Excel-based data analysis, visualization, and business reporting as an aspiring Data Analyst.
 
-## 👨‍💻 Project Information
+##  Project Information
 
 | Details | Information |
 |---|---|
