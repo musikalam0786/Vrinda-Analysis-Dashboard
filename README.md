@@ -1,4 +1,4 @@
-# 📊 Vrinda Store Sales Analysis Report (2022)
+#Vrinda-Store-Data-Analysis (Interactive Dashboard creation using MS Excel)
 
 ## 📌 Project Overview
 
